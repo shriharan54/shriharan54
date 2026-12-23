@@ -1,66 +1,27 @@
-<!-- Anime Lo-Fi Banner -->
-<p align="center">
-  <img src="https://giphy.com" width="100%" alt="Anime Coding Banner"/>
-</p>
 
-<h1 align="center">Yo! I'm <a href="https://github.com/shriharan54">Shriharan S</a> ⚔️</h1>
-<h3 align="center">Passionate Creator • Web Developer • Anime Enthusiast</h3>
+<!-- ========== ANIMATED HERO SECTION ========== -->
 
-<!-- Side-by-Side About Me & Anime GIF -->
-<img align="right" width="260" src="https://giphy.com" alt="Anime Typing GIF" />
+<div align="center">
 
-### 🍜 About Me
-- 🔭 Currently building **[LEARNTEST-ARENA](https://github.com)** — an AI-powered, Kahoot-inspired quiz platform
-- 🎨 Crafting user-centered web experiences over on my **[Portfolio](https://github.com)**
-- 💻 Focused on blending creativity with functionality in every project
-- ⚡ *"If you win, you live. If you lose, you die. If you don't fight, you can't win!"* — Eren Yeager
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111C44,100:00E5FF&height=180&section=header&text=SHRIHARAN%20S&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=17&descAlignY=60&animation=fadeIn" />
 
-<br clear="right"/>
+<br/>
 
----
+<a href="https://github.com/shriharan54">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=750&height=60&lines=Hello%2C+I'm+Shriharan+%F0%9F%91%8B;Software+Systems+Student+%F0%9F%92%BB;Aspiring+Full+Stack+Developer+%E2%9A%A1;Game+Development+Enthusiast+%F0%9F%8E%AE;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-</p>
+<br/>
 
----
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20%26%20GAME%20DEV-00E5FF?style=for-the-badge&labelColor=050816" />
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-9D4EDD?style=for-the-badge&labelColor=050816" />
 
-### 🔥 Featured Projects
+<br/><br/>
 
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[LEARNTEST-ARENA](https://github.com)** | Arena-style multiplayer quiz website with AI question generation from topics or PDFs. | `JavaScript` |
-| **[Portfolio](https://github.com)** | Personal portfolio highlighting creative, user-centered web projects and problem-solving. | `CSS` `HTML` |
+<a href="https://github.com/shriharan54">
+  <img src="https://komarev.com/ghpvc/?username=shriharan54&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
+</a>
 
----
+</div>
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="170em" src="https://vercel.app" alt="Shriharan's GitHub Stats" />
-  <img height="170em" src="https://vercel.app" alt="Top Languages" />
-</p>
-
----
-
-### 💬 Random Anime Quote
-<p align="center">
-  <img src="https://vercel.app" alt="Anime Quote" />
-</p>
-
----
-
-### 🌐 Connect With Me
-<p align="left">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-</p>
+<!-- ========== END HERO SECTION ========== -->
